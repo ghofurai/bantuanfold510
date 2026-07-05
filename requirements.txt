@@ -1,5 +1,4 @@
---only-binary=scikit-learn,numpy,pandas
-scikit-learn==1.4.2
+scikit-learn==1.5.0
 numpy>=1.26.0
 pandas>=2.0.0
 streamlit>=1.28.0
